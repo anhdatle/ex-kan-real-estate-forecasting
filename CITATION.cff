@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+message: "If you use this dataset or the EX-KAN method, please cite the published article below."
+type: dataset
+title: "EX-KAN processed real estate price and transaction volume data"
+authors:
+  - family-names: Le
+    given-names: Dat
+    orcid: "https://orcid.org/0009-0005-5038-8570"
+url: "https://github.com/anhdatle/EX-KAN"
+keywords:
+  - real estate forecasting
+  - Kolmogorov–Arnold network
+  - time series forecasting
+  - explainable artificial intelligence
+  - transaction volume
+  - elasticity
+preferred-citation:
+  type: article
+  authors:
+    - family-names: Le
+      given-names: Dat
+      orcid: "https://orcid.org/0009-0005-5038-8570"
+    - family-names: Rajasegarar
+      given-names: Sutharshan
+    - family-names: Luo
+      given-names: Wei
+    - family-names: Nguyen
+      given-names: Thanh Thi
+    - family-names: Angelova
+      given-names: Maia
+  title: "From prediction to explanation for price–volume dynamics in real estate market"
+  journal: "Interface Focus"
+  year: 2026
+  volume: 16
+  issue: 3
+  start: 20250069
+  doi: "10.1098/rsfs.2025.0069"
+  url: "https://doi.org/10.1098/rsfs.2025.0069"
