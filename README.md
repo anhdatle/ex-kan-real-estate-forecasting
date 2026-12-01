@@ -1,4 +1,4 @@
-# EX-KAN
+# EX-KAN for Explainable Real Estate Forecasting
 
 **From prediction to explanation for price–volume dynamics in real estate market**
 
